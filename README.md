@@ -31,6 +31,10 @@ Run the Streamlit explorer with:
 streamlit run app.py
 ```
 
+## Repository upload status
+
+This repository is being populated in stages. At present it contains the README, the pipeline entry-point file (main.py), dependency list (requirements.txt), the 30-row supplementary literature CSV, and provenance/licensing/upload notes. The full src modules, tests, application, result figures/tables and primary original/processed measurement directories from the supplied project ZIP have **not yet all been transferred**. Consequently, main.py is not runnable from this GitHub checkout until those missing project files are uploaded. See GITHUB_UPLOAD_GUIDE.md for the local import steps.
+
 ## Main structure
 
 - `Dataset/Original/`: source measurements (read-only inputs)
